@@ -1,0 +1,2 @@
+Linux is an open-source operating system that is free to use and modify. Linux is known for being secure and stable for servers and development. Linux lets users control the system through the terminal and commands. Linux has many different distributions like Ubuntu, Fedora, and Debian. Linux is widely used by developers for programming, networking, and cloud computing.
+

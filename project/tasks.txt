@@ -1,0 +1,2 @@
+Programming goals are to learn problem solving and logic to write efficient code. To understand algorithms, data structures, and basic AI concepts. To develop applications for desktop, web, and AI projects. To improve debugging, testing, and collaboration skills using version control. To practice continuous learning and keep up with new technologies.
+
